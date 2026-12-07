@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.8](https://github.com/RockefellerArchiveCenter/digital_ingest_transformation/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([d4f75fe](https://github.com/RockefellerArchiveCenter/digital_ingest_transformation/commit/d4f75fe3fa6c1ca9f44e96bb8ca8af00192ff059))
+* **deps:** Scheduled dependency updates ([8fe1256](https://github.com/RockefellerArchiveCenter/digital_ingest_transformation/commit/8fe12566b2d309b747072fbd056a7ab946a70933))
+
 ## [1.0.7](https://github.com/RockefellerArchiveCenter/digital_ingest_transformation/compare/v1.0.6...v1.0.7) (2026-11-19)
 
 
